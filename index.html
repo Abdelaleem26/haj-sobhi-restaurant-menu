@@ -98,6 +98,7 @@ section{padding:72px 0}
 .price{color:var(--gold);font-weight:800;white-space:nowrap}
 .item p{color:var(--muted);font-size:15px;line-height:1.6;margin-top:4px}
 .note{margin-top:26px;color:var(--muted);font-size:14px}
+.cat-head{grid-column:1/-1;font-size:24px;color:var(--gold);margin-top:26px}
 
 /* ---------- حكايتنا ---------- */
 .story{display:grid;gap:34px;align-items:center}
@@ -127,6 +128,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 .ph-note{font-size:12px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
+<noscript><style>.lang,.tabs{display:none}</style></noscript>
 </head>
 <body>
 
@@ -222,58 +224,78 @@ const T = {
 
 <header><div class="wrap nav">
   <a class="logo" href="#top">الحاج صبحي <small>HAJ SOBHI</small></a>
-  <nav class="links" aria-label="Main"><a href="#menu" data-t="nav0"></a><a href="#story" data-t="nav1"></a><a href="#visit" data-t="nav2"></a></nav>
-  <button class="lang" id="lang" type="button"></button>
+  <nav class="links" aria-label="Main"><a href="#menu" data-t="nav0">المنيو</a><a href="#story" data-t="nav1">حكايتنا</a><a href="#visit" data-t="nav2">مواعيدنا</a></nav>
+  <button class="lang" id="lang" type="button">English</button>
 </div></header>
 
 <main id="top">
   <section class="hero" style="padding:0">
     <div class="txt">
-      <p class="eyebrow" data-t="eyebrow"></p>
-      <h1 data-t="h1" data-html></h1>
-      <p data-t="hero"></p>
-      <div class="btns"><a class="btn" href="#menu" data-t="cta1"></a><a class="btn o" href="#visit" data-t="cta2"></a></div>
+      <p class="eyebrow" data-t="eyebrow">أكل مصري بلدي</p>
+      <h1 data-t="h1" data-html>أكل بيتنا.. <em>على سفرتكم</em></h1>
+      <p data-t="hero">كشري بالدقة الحارّة، وفول على أصوله، وملوخية بتتعمل كل يوم الصبح. قاعدين في وسط البلد.</p>
+      <div class="btns"><a class="btn" href="#menu" data-t="cta1">شوف المنيو</a><a class="btn o" href="#visit" data-t="cta2">احجز طاولة</a></div>
     </div>
     <div class="pic" role="img" aria-label="كشري"></div>
   </section>
-  <div class="strip" data-t="strip"></div>
+  <div class="strip" data-t="strip">توصيل لحد باب البيت في وسط البلد والزمالك وجاردن سيتي</div>
 
   <section id="favs"><div class="wrap">
-    <div class="sec-head"><h2 data-t="favT"></h2><p data-t="favP"></p></div>
-    <div class="fav" id="fav"></div>
+    <div class="sec-head"><h2 data-t="favT">اللي مفيش زيّه</h2><p data-t="favP">أكتر ٣ أطباق بيرجّعوا الناس تاني.</p></div>
+    <div class="fav" id="fav"><figure><img src="images/koshari.jpg" alt="كشري الحاج صبحي" loading="lazy"><figcaption><b>كشري الحاج صبحي</b><span>٥٥ ج.م</span></figcaption></figure><figure><img src="images/molokhia.jpg" alt="ملوخية بالفراخ" loading="lazy"><figcaption><b>ملوخية بالفراخ</b><span>١٢٠ ج.م</span></figcaption></figure><figure><img src="images/grill.jpg" alt="مشاوي مشكّلة" loading="lazy"><figcaption><b>مشاوي مشكّلة</b><span>٢٤٠ ج.م</span></figcaption></figure></div>
   </div></section>
 
   <section class="menu" id="menu"><div class="wrap">
-    <div class="sec-head"><h2 data-t="menuT"></h2><p data-t="menuP"></p></div>
-    <div class="tabs" role="tablist" id="tabs"></div>
-    <div class="items" id="items"></div>
-    <p class="note" data-t="note"></p>
+    <div class="sec-head"><h2 data-t="menuT">المنيو</h2><p data-t="menuP">الأسعار بالجنيه المصري.</p></div>
+    <div class="tabs" role="tablist" id="tabs"><button class="tab" role="tab" data-cat="breakfast" aria-selected="true">فطار</button><button class="tab" role="tab" data-cat="mains" aria-selected="false">أطباق رئيسية</button><button class="tab" role="tab" data-cat="grill" aria-selected="false">مشويات</button><button class="tab" role="tab" data-cat="sweets" aria-selected="false">حلويات ومشروبات</button></div>
+    <div class="items" id="items">
+      <h3 class="cat-head">فطار</h3>
+      <article class="item"><img src="images/ful.jpg" alt="" loading="lazy"><div><div class="row"><h3>فول مدمس</h3><span class="dots"></span><span class="price">٣٥ ج.م</span></div><p>مدمس بالزيت الحار والليمون، وعيش بلدي سخن.</p></div></article>
+      <article class="item"><img src="images/taameya.jpg" alt="" loading="lazy"><div><div class="row"><h3>طعمية بالسمسم</h3><span class="dots"></span><span class="price">٣٠ ج.م</span></div><p>خمس قطع محمّرة لحظة الطلب مع سلطة وطحينة.</p></div></article>
+      <article class="item noimg"><div><div class="row"><h3>باذنجان مقلي</h3><span class="dots"></span><span class="price">٤٥ ج.م</span></div><p>شرائح باذنجان مقرمشة بصوص الدقة.</p></div></article>
+      <article class="item noimg"><div><div class="row"><h3>فول بالطحينة</h3><span class="dots"></span><span class="price">٤٠ ج.م</span></div><p>فول مهروس بالطحينة والبقدونس.</p></div></article>
+      <h3 class="cat-head">أطباق رئيسية</h3>
+      <article class="item"><img src="images/koshari.jpg" alt="" loading="lazy"><div><div class="row"><h3>كشري وسط</h3><span class="dots"></span><span class="price">٥٥ ج.م</span></div><p>رز ومكرونة وعدس وحمص، بالدقة والشطة وصلصة الطماطم والتقلية.</p></div></article>
+      <article class="item"><img src="images/molokhia.jpg" alt="" loading="lazy"><div><div class="row"><h3>ملوخية بالفراخ</h3><span class="dots"></span><span class="price">١٢٠ ج.م</span></div><p>ملوخية خضرا بالتقلية، مع ربع فرخة ورز بالشعرية.</p></div></article>
+      <article class="item"><img src="images/mahshi.jpg" alt="" loading="lazy"><div><div class="row"><h3>محشي ورق عنب</h3><span class="dots"></span><span class="price">١٨٠ ج.م</span></div><p>نص كيلو ملفوف يدوي بالرز والأعشاب.</p></div></article>
+      <article class="item noimg"><div><div class="row"><h3>مسقعة بالباذنجان</h3><span class="dots"></span><span class="price">٩٥ ج.م</span></div><p>في طاجن فخار مع عيش.</p></div></article>
+      <h3 class="cat-head">مشويات</h3>
+      <article class="item"><img src="images/chicken.jpg" alt="" loading="lazy"><div><div class="row"><h3>فرخة مشوية (ربع)</h3><span class="dots"></span><span class="price">١١٠ ج.م</span></div><p>متبّلة ومشوية على الفحم، مع رز أصفر وسلطة.</p></div></article>
+      <article class="item"><img src="images/grill.jpg" alt="" loading="lazy"><div><div class="row"><h3>مشاوي مشكّلة</h3><span class="dots"></span><span class="price">٢٤٠ ج.م</span></div><p>كفتة وكباب وشيش طاووق، تكفي شخصين.</p></div></article>
+      <article class="item noimg"><div><div class="row"><h3>كفتة (٤ أسياخ)</h3><span class="dots"></span><span class="price">٨٥ ج.م</span></div><p>كفتة بلدي مع طحينة وعيش.</p></div></article>
+      <h3 class="cat-head">حلويات ومشروبات</h3>
+      <article class="item"><img src="images/omali.jpg" alt="" loading="lazy"><div><div class="row"><h3>أم علي</h3><span class="dots"></span><span class="price">٦٥ ج.م</span></div><p>في الفرن بالمكسرات واللبن، بتتقدم سخنة.</p></div></article>
+      <article class="item noimg"><div><div class="row"><h3>رز بلبن</h3><span class="dots"></span><span class="price">٣٥ ج.م</span></div><p>بالقرفة والمكسرات.</p></div></article>
+      <article class="item noimg"><div><div class="row"><h3>شاي بالنعناع</h3><span class="dots"></span><span class="price">١٥ ج.م</span></div><p>كوباية كبيرة.</p></div></article>
+      <article class="item noimg"><div><div class="row"><h3>كركديه</h3><span class="dots"></span><span class="price">٢٥ ج.م</span></div><p>ساقع أو سخن.</p></div></article>
+    </div>
+    <p class="note" data-t="note">الأسعار شاملة الضريبة. لو عندك حساسية من أي مكوّن قول للجرسون قبل الطلب.</p>
   </div></section>
 
   <section id="story"><div class="wrap story">
     <img src="images/bread.jpg" alt="" loading="lazy">
     <div>
-      <h2 data-t="storyT"></h2>
-      <p data-t="s1"></p><p data-t="s2"></p>
-      <div class="nums" id="nums"></div>
+      <h2 data-t="storyT">من مطبخ الحاج صبحي</h2>
+      <p data-t="s1">الحاج صبحي بدأ بعربية كشري صغيرة في الشارع ده. النهارده المكان اتوسّع، بس الوصفة هي هي.</p><p data-t="s2">الفول بيتسوّى ٨ ساعات على نار هادية، والعيش بنجيبه سخن من الفرن اللي في أول الشارع، والتقلية بتتعمل على الطلب.</p>
+      <div class="nums" id="nums"><div><b>بلدي</b><span>أكل مصري على أصوله</span></div><div><b>طازة</b><span>بيتعمل كل يوم الصبح</span></div><div><b>على الفحم</b><span>المشويات</span></div></div>
     </div>
   </div></section>
 
   <section class="visit" id="visit"><div class="wrap">
-    <div class="sec-head"><h2 data-t="visitT"></h2><p data-t="visitP"></p></div>
+    <div class="sec-head"><h2 data-t="visitT">مواعيدنا وعنواننا</h2><p data-t="visitP">افتح كل يوم، حتى في الأعياد.</p></div>
     <div class="cols">
-      <table class="hours" id="hours"></table>
+      <table class="hours" id="hours"><tr><td>السبت - الأربعاء</td><td>١٢ ظهرًا - ١٢ بعد منتصف الليل</td></tr><tr><td>الخميس والجمعة</td><td>١١ صباحًا - ٢ بعد منتصف الليل</td></tr></table>
       <div>
-        <h3 data-t="addr"></h3><p id="addr"></p>
-        <h3 style="margin-top:20px" data-t="call"></h3><p dir="ltr" style="text-align:start" id="phone"></p>
-        <a class="btn" id="callBtn" href="#visit" data-t="callBtn"></a>
-        <div class="map" data-t="mapT"></div>
+        <h3 data-t="addr">العنوان</h3><p id="addr">١٨ شارع شامبليون، وسط البلد، القاهرة</p>
+        <h3 style="margin-top:20px" data-t="call">للحجز والاستفسار</h3><p dir="ltr" style="text-align:start" id="phone">0100 000 0000</p>
+        <a class="btn" id="callBtn" href="tel:01000000000" data-t="callBtn">اتصل بينا</a>
+        <div class="map" data-t="mapT">الخريطة هنا</div>
       </div>
     </div>
   </div></section>
 </main>
 
-<footer><div class="wrap"><span data-t="foot"></span><span class="ph-note" data-t="photos"></span></div></footer>
+<footer><div class="wrap"><span data-t="foot">© ٢٠٢٦ مطعم الحاج صبحي. كل الحقوق محفوظة.</span><span class="ph-note" data-t="photos">الصور من Wikimedia Commons وPexels، التفاصيل في README.</span></div></footer>
 
 <script>
 /* =====================================================================
