@@ -35,3 +35,18 @@ A single-page menu site for a fictional Egyptian restaurant. Arabic RTL first, E
 الصور المعدّلة بس بالقص وتصغير الحجم. ملفات CC BY-SA لازم أي شغل مبني عليها يحتفظ بنفس الترخيص مع ذكر صاحب الصورة.
 
 > بعض صور Pexels (طعمية، مشاوي، فرخة) مش مصرية بالضرورة، وهي هنا للعرض. استبدلها بصور أطباقك الحقيقية.
+
+## صور من الموقع
+
+| الرئيسية | المنيو | حكايتنا |
+|---|---|---|
+| ![الرئيسية](screenshots/1-home.png) | ![المنيو](screenshots/2-menu.png) | ![حكايتنا](screenshots/3-story.png) |
+
+| مواعيدنا | الجوال | منيو الجوال |
+|---|---|---|
+| ![مواعيدنا](screenshots/4-visit.png) | ![الجوال](screenshots/5-mobile.png) | ![منيو الجوال](screenshots/6-mobile-menu.png) |
+
+---
+
+إعداد: عبدالعليم جمال — Junior Full-Stack Developer، المنصورة، مصر.
+GitHub: https://github.com/Abdelaleem26
