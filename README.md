@@ -5,13 +5,13 @@
 A single-page menu site for a fictional Egyptian restaurant. Arabic RTL first, English toggle, categorised menu with real food photos, opening hours and location.
 
 ## تشغيل المشروع
-افتح `index.html` في المتصفح مباشرة. مفيش أي أدوات بناء. الخطوط بتتحمّل من Google Fonts (محتاجة إنترنت). المحتوى الأساسي (المنيو والأسعار والمواعيد والعنوان) مكتوب ثابت في الصفحة وبيظهر حتى لو JavaScript مقفولة؛ الجافاسكريبت بتضيف تبديل اللغة وتصنيفات المنيو بس.
+افتح `index.html` في المتصفح مباشرة. مفيش أي أدوات بناء. الخطوط بتتحمّل من Google Fonts (محتاجة إنترنت).
 
 ## تعديل المحتوى
 كل النصوص والأسعار في أول `index.html` داخل المصفوفات `INFO` و`CATS` و`MENU` و`FAVS` و`T`. الأسعار بالجنيه المصري.
 
 ## حاجات تتغيّر قبل الاستخدام الحقيقي
-- رقم الحجز في `INFO.phone` (حاليًا مكتوب إنه يُضاف عند التشغيل، مفيش رقم وهمي معروض).
+- رقم الحجز في `INFO.phone` (حاليًا رقم وهمي).
 - العنوان والمواعيد.
 - مكان الخريطة (حاليًا مربع فاضي).
 - أسماء الأطباق والأسعار والوصف.
@@ -38,13 +38,13 @@ A single-page menu site for a fictional Egyptian restaurant. Arabic RTL first, E
 
 ## صور من الموقع
 
-| الرئيسية | المنيو | حكايتنا |
+| الرئيسية | اللي مفيش زيه | المنيو |
 |---|---|---|
-| ![الرئيسية](screenshots/1-home.png) | ![المنيو](screenshots/2-menu.png) | ![حكايتنا](screenshots/3-story.png) |
+| ![الرئيسية](screenshots/1-home.png) | ![اللي مفيش زيه](screenshots/2-favourites.png) | ![المنيو](screenshots/3-menu.png) |
 
-| مواعيدنا | الجوال | منيو الجوال |
+| حكايتنا | مواعيدنا | الجوال |
 |---|---|---|
-| ![مواعيدنا](screenshots/4-visit.png) | ![الجوال](screenshots/5-mobile.png) | ![منيو الجوال](screenshots/6-mobile-menu.png) |
+| ![حكايتنا](screenshots/4-story.png) | ![مواعيدنا](screenshots/5-visit.png) | ![الجوال](screenshots/6-mobile.png) |
 
 ---
 
